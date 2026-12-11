@@ -1,0 +1,808 @@
+{
+  "scope": {
+    "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+    "manufacturer": "TEKTRONIX",
+    "model": "TBS2074",
+    "serial": "C020079",
+    "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+    "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+    "backend": "@ivi"
+  },
+  "events": [],
+  "checkpoints": {
+    "configured_di0": {
+      "PinModeDI0": 2,
+      "AOChannelsAssignedToDI0": 1,
+      "DIPortInvert": 1
+    },
+    "sine_settings": "SineSettings0Payload(cycles=np.uint32(0), duration=np.uint32(0), update_frequency=np.uint32(100000), frequency=np.uint32(20), amplitude=np.float32(2.0), vertical_shift=np.float32(2.0), normalized_phase_shift=np.float32(0.0))",
+    "ready_running": 14,
+    "ao0_after_script_stop_v": -0.00015259021893143654,
+    "ready_restart": 14,
+    "cleanup_ao0_v": -0.00015259021893143654,
+    "cleanup_ready": 15
+  },
+  "captures": {
+    "idle_before": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 1250000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": -39
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 30
+        }
+      }
+    },
+    "run1_overview": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 62500.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 20.00ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 1.6e-05,
+            "x_zero": -0.16,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -40,
+          "raw_max": 41
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 20.00ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 1.6e-05,
+            "x_zero": -0.16,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 30
+        }
+      }
+    },
+    "run1_rising": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 12500000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": 41
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 29
+        }
+      }
+    },
+    "run1_falling": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 12500000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": -9
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 29
+        }
+      }
+    },
+    "run1_detail": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 1250000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -40,
+          "raw_max": -11
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 30
+        }
+      }
+    },
+    "stopped": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 1250000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": -39
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 29
+        }
+      }
+    },
+    "run2_overview": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 62500.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 20.00ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 1.6e-05,
+            "x_zero": -0.16,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -40,
+          "raw_max": 41
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 20.00ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 1.6e-05,
+            "x_zero": -0.16,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 30
+        }
+      }
+    },
+    "run2_rising": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 12500000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": 42
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -32,
+          "raw_max": 30
+        }
+      }
+    },
+    "run2_falling": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 12500000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": -26
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 100.0us/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-08,
+            "x_zero": -0.0008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 29
+        }
+      }
+    },
+    "idle_after": {
+      "channels": [
+        1,
+        2
+      ],
+      "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+      "identity": {
+        "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "manufacturer": "TEKTRONIX",
+        "model": "TBS2074",
+        "serial": "C020079",
+        "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+        "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+        "backend": "@ivi"
+      },
+      "start": 1,
+      "stop": 20000,
+      "points": 20000,
+      "record_length": 20000,
+      "sample_rate_hz": 1250000.0,
+      "acquisition_mode": "SAMPLE",
+      "snapshot": {
+        "was_running": false,
+        "temporarily_stopped": false,
+        "left_stopped": true,
+        "note": "All channels come from one frozen acquisition record."
+      },
+      "channels_metadata": {
+        "1": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch1, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -41,
+          "raw_max": -39
+        },
+        "2": {
+          "preamble": {
+            "byte_count": 1,
+            "bit_count": 8,
+            "encoding": "BINARY",
+            "binary_format": "RI",
+            "byte_order": "MSB",
+            "waveform_id": "Ch2, DC coupling, 1.000V/div, 1.000ms/div, 20000 points, Sample mode",
+            "point_count": 20000,
+            "point_format": "Y",
+            "x_unit": "s",
+            "x_increment": 8e-07,
+            "x_zero": -0.008,
+            "point_offset": 0.0,
+            "y_unit": "V",
+            "y_multiplier": 0.05,
+            "y_offset": -40.0,
+            "y_zero": 0.0,
+            "reported_record_length": 20000,
+            "filter_frequency_hz": 100000000.0
+          },
+          "raw_min": -31,
+          "raw_max": 30
+        }
+      }
+    }
+  },
+  "firmware": "3.0"
+}

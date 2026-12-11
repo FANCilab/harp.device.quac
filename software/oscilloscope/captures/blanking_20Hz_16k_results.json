@@ -1,0 +1,185 @@
+{
+ "di0": {
+  "freq": 16128.1,
+  "max": 3.95,
+  "min": -0.15
+ },
+ "s20_overview_100ms": {
+  "csv_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103032_281556Z_83dc41_s20_overview_100ms.csv",
+  "plot_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103032_281556Z_83dc41_s20_overview_100ms.png",
+  "sample_interval_s": 8e-06,
+  "statistics": {
+   "ch1": {
+    "min_v": -1.0250000000000001,
+    "max_v": 1.0250000000000001,
+    "mean_v": 0.012320000000000001,
+    "raw_min": -41,
+    "raw_max": 41,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch2": {
+    "min_v": -1.0250000000000001,
+    "max_v": 1.05,
+    "mean_v": 0.02513375,
+    "raw_min": -41,
+    "raw_max": 42,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch3": {
+    "min_v": -0.15000000000000002,
+    "max_v": 3.95,
+    "mean_v": 0.6951325,
+    "raw_min": -43,
+    "raw_max": 39,
+    "lsb_v": 0.05,
+    "clipped": false
+   }
+  }
+ },
+ "s20_wide_200us": {
+  "csv_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103034_836513Z_9d424c_s20_wide_200us.csv",
+  "plot_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103034_836513Z_9d424c_s20_wide_200us.png",
+  "sample_interval_s": 1.6e-08,
+  "statistics": {
+   "ch1": {
+    "min_v": -0.07500000000000001,
+    "max_v": 0.17500000000000002,
+    "mean_v": 0.06867000000000001,
+    "raw_min": -3,
+    "raw_max": 7,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch2": {
+    "min_v": 0.07500000000000001,
+    "max_v": 0.2,
+    "mean_v": 0.14273000000000002,
+    "raw_min": 3,
+    "raw_max": 8,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch3": {
+    "min_v": -0.15000000000000002,
+    "max_v": 3.95,
+    "mean_v": 0.6656650000000001,
+    "raw_min": -43,
+    "raw_max": 39,
+    "lsb_v": 0.05,
+    "clipped": false
+   }
+  }
+ },
+ "s20_edge_RISE": {
+  "csv_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103036_124900Z_0b8756_s20_edge_RISE.csv",
+  "plot_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103036_124900Z_0b8756_s20_edge_RISE.png",
+  "sample_interval_s": 2e-09,
+  "statistics": {
+   "ch1": {
+    "min_v": -0.025,
+    "max_v": 0.9750000000000001,
+    "mean_v": 0.60766125,
+    "raw_min": -1,
+    "raw_max": 39,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch2": {
+    "min_v": 0.9,
+    "max_v": 1.0,
+    "mean_v": 0.9566125,
+    "raw_min": 36,
+    "raw_max": 40,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch3": {
+    "min_v": -0.15000000000000002,
+    "max_v": 4.0,
+    "mean_v": 1.1072375,
+    "raw_min": -43,
+    "raw_max": 40,
+    "lsb_v": 0.05,
+    "clipped": false
+   }
+  }
+ },
+ "s20_edge_FALL": {
+  "csv_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103037_404196Z_861f68_s20_edge_FALL.csv",
+  "plot_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1-ch2-ch3_20261021T103037_404196Z_861f68_s20_edge_FALL.png",
+  "sample_interval_s": 2e-09,
+  "statistics": {
+   "ch1": {
+    "min_v": -0.75,
+    "max_v": 0.05,
+    "mean_v": -0.3629025000000001,
+    "raw_min": -30,
+    "raw_max": 2,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch2": {
+    "min_v": -0.775,
+    "max_v": -0.675,
+    "mean_v": -0.7261500000000001,
+    "raw_min": -31,
+    "raw_max": -27,
+    "lsb_v": 0.025,
+    "clipped": false
+   },
+   "ch3": {
+    "min_v": -0.15000000000000002,
+    "max_v": 3.95,
+    "mean_v": 1.1061900000000002,
+    "raw_min": -43,
+    "raw_max": 39,
+    "lsb_v": 0.05,
+    "clipped": false
+   }
+  }
+ },
+ "phase_drift": [
+  [
+   1.1,
+   2.31
+  ],
+  [
+   2.5,
+   2.19
+  ],
+  [
+   3.9,
+   2.73
+  ],
+  [
+   5.4,
+   2.65
+  ],
+  [
+   6.8,
+   3.04
+  ],
+  [
+   8.1,
+   2.0
+  ],
+  [
+   9.6,
+   2.27
+  ],
+  [
+   11.0,
+   1.76
+  ],
+  [
+   12.3,
+   1.37
+  ],
+  [
+   13.7,
+   1.03
+  ]
+ ]
+}

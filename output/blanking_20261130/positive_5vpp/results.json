@@ -1,0 +1,62 @@
+{
+  "run1": {
+    "frequency_hz": 19.99869912514701,
+    "center_v": 2.525809359474929,
+    "vpp": 5.02750274293522,
+    "range_fit_v": [
+      0.012057988007319054,
+      5.039560730942539
+    ],
+    "sampled_min_on_v": 0.0,
+    "sampled_max_on_v": 5.05,
+    "on_fit_residual_rms_v": 0.019590339438304922,
+    "blanked_mean_v": 0.010122432859399684,
+    "blanked_max_abs_v": 0.05,
+    "high_fit_samples": 419,
+    "low_samples": 12660
+  },
+  "run2": {
+    "frequency_hz": 20.00289734928042,
+    "center_v": 2.5329360729205956,
+    "vpp": 5.031903266358686,
+    "range_fit_v": [
+      0.016984439741252633,
+      5.048887706099938
+    ],
+    "sampled_min_on_v": 0.0,
+    "sampled_max_on_v": 5.05,
+    "on_fit_residual_rms_v": 0.018998808269167868,
+    "blanked_mean_v": 0.016456345137629152,
+    "blanked_max_abs_v": 0.05,
+    "high_fit_samples": 445,
+    "low_samples": 12679
+  },
+  "gate": {
+    "frequency_hz": 2681.568121700744,
+    "high_width_us": 72.43164418377324,
+    "duty_high_pct": 19.42303880455774,
+    "low_v": 0.5,
+    "high_v": 3.4
+  },
+  "edge_delay_us": {
+    "enable": {
+      "count": 19,
+      "minimum": 2.0276428571428435,
+      "median": 7.390330330330277,
+      "maximum": 11.261016042780643
+    },
+    "blank": {
+      "count": 17,
+      "minimum": 1.930256410256407,
+      "median": 2.0227208976156525,
+      "maximum": 2.337058823529423
+    }
+  },
+  "edge_delay_method": "AO0 50% local step relative to CH2 crossing 1.95 V, 12.5 MS/s, AO0 steps above 0.75 V; delays include scope and cabling effects.",
+  "edge_match_counts": {
+    "eligible_rise": 19,
+    "eligible_fall": 17,
+    "matched_rise": 19,
+    "matched_fall": 17
+  }
+}

@@ -23,7 +23,7 @@ import device as quac
 # the mute/unmute in this setup.
 
 # ----CUSTOM SETTINGS------------------------------------------------
-COM_PORT = "/dev/ttyACM0" if os.name == "posix" else "COM3"
+COM_PORT = "/dev/ttyACM0" if os.name == "posix" else "COM14"
 
 CHANNEL = 0
 WAVEFORM_TYPE = quac.PlayerType.SINE

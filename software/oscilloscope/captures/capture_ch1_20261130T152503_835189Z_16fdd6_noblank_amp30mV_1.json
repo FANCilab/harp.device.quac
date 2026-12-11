@@ -1,0 +1,67 @@
+{
+  "channels": [
+    1
+  ],
+  "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+  "identity": {
+    "idn": "TEKTRONIX,TBS2074,C020079,CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+    "manufacturer": "TEKTRONIX",
+    "model": "TBS2074",
+    "serial": "C020079",
+    "firmware": "CF:91.1CT FV:v1.26.0; FPGA:v1.21;",
+    "resource": "USB::0x0699::0x03C6::C020079::INSTR",
+    "backend": "@ivi"
+  },
+  "start": 1,
+  "stop": 200000,
+  "points": 200000,
+  "record_length": 200000,
+  "sample_rate_hz": 3125000.0,
+  "acquisition_mode": "SAMPLE",
+  "snapshot": {
+    "was_running": false,
+    "temporarily_stopped": false,
+    "left_stopped": true,
+    "note": "All channels come from one frozen acquisition record."
+  },
+  "label": "noblank_amp30mV_1",
+  "csv_path": "D:\\Github\\Rossi\\2P_Circuits\\harp.device.quac\\software\\oscilloscope\\captures\\capture_ch1_20261130T152503_835189Z_16fdd6_noblank_amp30mV_1.csv",
+  "shared_time_axis": true,
+  "sample_interval_s": 3.2e-07,
+  "first_time_s": -0.032,
+  "last_time_s": 0.03199968,
+  "statistics": {
+    "ch1": {
+      "min_v": -0.041,
+      "max_v": 0.041,
+      "mean_v": -0.0027868225,
+      "raw_min": -82,
+      "raw_max": 82,
+      "lsb_v": 0.0005,
+      "clipped": false
+    }
+  },
+  "preambles": {
+    "ch1": {
+      "byte_count": 1,
+      "bit_count": 8,
+      "encoding": "BINARY",
+      "binary_format": "RI",
+      "byte_order": "MSB",
+      "waveform_id": "Ch1, DC coupling, 10.000mV/div, 4.000ms/div, 200000 points, Sample mode",
+      "point_count": 200000,
+      "point_format": "Y",
+      "x_unit": "s",
+      "x_increment": 3.2e-07,
+      "x_zero": -0.032,
+      "point_offset": 0.0,
+      "y_unit": "V",
+      "y_multiplier": 0.0005,
+      "y_offset": 0.0,
+      "y_zero": 0.0,
+      "reported_record_length": 200000,
+      "filter_frequency_hz": 100000000.0
+    }
+  },
+  "captured_utc": "2026-11-30T15:25:04.247120+00:00"
+}
