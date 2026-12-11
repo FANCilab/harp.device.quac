@@ -28,7 +28,7 @@ from harp.protocol import HarpMessage
 import device as quac
 
 # ----CUSTOM SETTINGS------------------------------------------------
-COM_PORT = "/dev/ttyACM0" if os.name == "posix" else "COM14"
+COM_PORT = "/dev/ttyACM0" if os.name == "posix" else "COM8"
 
 FREQUENCY_HZ = 20
 AMPLITUDE_VOLTS = 2.0         # peak, from the centre of the sine
@@ -37,7 +37,7 @@ AMPLITUDE_VOLTS = 2.0         # peak, from the centre of the sine
 VERTICAL_SHIFT_VOLTS = 2.0
 UPDATE_FREQUENCY_HZ = 100_000  # DAC samples per second
 DURATION_US = 0                # 0 = play until Enter is pressed again
-INVERT_BLANK = True            # True = blank while DI0 is LOW instead of HIGH
+INVERT_BLANK = False            # True = blank while DI0 is LOW instead of HIGH
 # ----END OF CUSTOM SETTINGS-----------------------------------------
 
 AO0 = quac.AnalogOutputs.AO0

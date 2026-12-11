@@ -28,7 +28,7 @@ from harp.protocol import HarpMessage
 import device as quac
 
 # ----CUSTOM SETTINGS------------------------------------------------
-COM_PORT = "/dev/ttyACM0" if os.name == "posix" else "COM14"
+COM_PORT = "/dev/ttyACM0" if os.name == "posix" else "COM8"
 
 FREQUENCY_HZ = 20
 AMPLITUDE_VOLTS = 1.0          # peak, from the centre of the sine
