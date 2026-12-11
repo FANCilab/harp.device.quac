@@ -17,6 +17,9 @@ desktop.ini
 
 # zips
 *.zip
+# csvs
+*.csv
+
 
 # Python package-generated
 *.egg-info
